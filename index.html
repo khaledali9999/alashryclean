@@ -157,6 +157,32 @@
         justify-content: center;
       }
     }
+
+    /* ===== ANIMATIONS ===== */
+    .animate-fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .animate-fade-in {
+      opacity: 0;
+      transition: opacity 0.7s ease;
+    }
+    .animate-scale-in {
+      opacity: 0;
+      transform: scale(0.93);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .animate-fade-up.visible  { opacity: 1; transform: translateY(0); }
+    .animate-fade-in.visible  { opacity: 1; }
+    .animate-scale-in.visible { opacity: 1; transform: scale(1); }
+
+    .delay-1 { transition-delay: 0.08s; }
+    .delay-2 { transition-delay: 0.18s; }
+    .delay-3 { transition-delay: 0.28s; }
+    .delay-4 { transition-delay: 0.38s; }
+    .delay-5 { transition-delay: 0.48s; }
+    .delay-6 { transition-delay: 0.58s; }
   </style>
 </head>
 <body class="text-gray-800 bg-white overflow-x-hidden">
@@ -167,7 +193,7 @@
 
       <!-- Logo -->
       <div class="flex flex-col items-center justify-center flex-shrink-0">
-     <img src="/ChatGPT Image Jul 10, 2026, 03_35_40 AM.png" class="w-24 object-contain" alt="">
+        <img src="/ChatGPT Image Jul 10, 2026, 03_35_40 AM.png" class="w-24 object-contain" alt=""/>
       </div>
 
       <!-- Desktop Nav Links -->
@@ -175,9 +201,9 @@
         <a href="#" class="bg-accent text-secondary px-4 lg:px-5 py-1.5 rounded-full">الرئيسية</a>
         <a href="#services" class="hover:text-secondary transition-colors">خدماتنا</a>
         <a href="#features" class="hover:text-secondary transition-colors">مميزاتنا</a>
-        <a href="#" class="hover:text-secondary transition-colors">من نحن</a>
-        <a href="#" class="hover:text-secondary transition-colors hidden lg:block">الأسئلة الشائعة</a>
-        <a href="#" class="hover:text-secondary transition-colors">تواصل معنا</a>
+        <a href="#about" class="hover:text-secondary transition-colors">من نحن</a>
+        <a href="#faq" class="hover:text-secondary transition-colors hidden lg:block">الأسئلة الشائعة</a>
+        <a href="#cta" class="hover:text-secondary transition-colors">تواصل معنا</a>
       </div>
 
       <!-- Desktop CTA -->
@@ -207,9 +233,9 @@
       <a href="#" class="block py-2.5 px-4 rounded-xl text-secondary font-bold text-sm bg-accent">الرئيسية</a>
       <a href="#services" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">خدماتنا</a>
       <a href="#features" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">مميزاتنا</a>
-      <a href="#" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">من نحن</a>
-      <a href="#" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">الأسئلة الشائعة</a>
-      <a href="#" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">تواصل معنا</a>
+      <a href="#about" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">من نحن</a>
+      <a href="#faq" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">الأسئلة الشائعة</a>
+      <a href="#cta" class="block py-2.5 px-4 rounded-xl text-gray-700 font-bold text-sm hover:bg-accent">تواصل معنا</a>
       <div class="flex gap-3 mt-3 px-2">
         <a href="tel:01027432486"
            class="flex-1 bg-secondary text-white py-3 rounded-full font-bold text-sm flex items-center justify-center gap-2 shadow-md">
@@ -225,42 +251,34 @@
 
   <!-- ======================== HERO ======================== -->
   <section class="relative min-h-[90vh] flex items-end md:items-center overflow-hidden bg-white">
-
-    <!-- Background image: full on mobile, left 55% on desktop -->
     <div class="absolute inset-0 z-0">
-     <img
-  src="/ChatGPT Image Jul 10, 2026, 04_05_30 AM.png"
-  alt="مغسلة السجاد"
-  class="absolute inset-0 w-full h-full object-cover md:w-[55%] md:right-auto"
-  style="object-position: center top;"
-/>
-      <!-- desktop: fade from left image to right content -->
+      <img
+        src="/ChatGPT Image Jul 10, 2026, 04_05_30 AM.png"
+        alt="مغسلة السجاد"
+        class="absolute inset-0 w-full h-full object-cover md:w-[55%] md:right-auto"
+        style="object-position: center top;"
+      />
       <div class="hero-bg absolute inset-0"></div>
     </div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full py-10 md:py-20">
-      <!-- Content: right-aligned on desktop, centered on mobile -->
       <div class="w-full md:max-w-xl md:ml-auto">
 
-        <!-- Badge -->
-        <div class="quality-badge mb-5">
+        <div class="quality-badge mb-5 animate-fade-up delay-1">
           <i class="fas fa-shield-alt text-secondary"></i>
           نظافة.. جودة.. ثقة
         </div>
 
-        <!-- Title -->
-        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-primary leading-tight mb-4">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-primary leading-tight mb-4 animate-fade-up delay-2">
           مغسلة سجاد<br/>
           <span class="text-secondary">العشري</span>
         </h1>
 
-        <!-- Subtitle -->
-        <p class="text-gray-600 pt-2 text-sm sm:text-base md:text-lg mb-8 leading-relaxed max-w-md">
+        <p class="text-gray-600 pt-2 text-sm sm:text-base md:text-lg mb-8 leading-relaxed max-w-md animate-fade-up delay-3">
           نعتني بسجادك كما تستحق، بأحدث الأجهزة وأفضل مواد التنظيف للحفاظ على جماله وجودته.
         </p>
 
-        <!-- CTA Buttons -->
-        <div class="hero-cta-row flex flex-wrap gap-3 mb-8">
+        <div class="hero-cta-row flex flex-wrap gap-3 mb-8 animate-fade-up delay-4">
           <a href="https://wa.me/201027432486" class="btn-primary">
             <i class="fas fa-phone-alt"></i>
             تواصل معنا الآن
@@ -271,8 +289,7 @@
           </a>
         </div>
 
-        <!-- 4 Feature mini-boxes -->
-        <div class="grid grid-cols-4 gap-2">
+        <div class="grid grid-cols-4 gap-2 animate-fade-up delay-5">
           <div class="feature-icon-box">
             <i class="fas fa-award text-secondary text-lg sm:text-xl"></i>
             <div class="text-center">
@@ -310,28 +327,28 @@
   <!-- ======================== STATS ======================== -->
   <section class="py-10 md:py-12 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl">
+      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl animate-scale-in">
         <div class="relative z-10 py-10 px-4 sm:px-8 md:px-14 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-2 text-white text-center">
 
-          <div class="flex flex-col items-center">
+          <div class="flex flex-col items-center animate-fade-up delay-1">
             <div class="text-white text-xl mb-2"><i class="far fa-clock"></i></div>
             <div class="text-3xl md:text-4xl font-black mb-1">24/7</div>
             <div class="text-xs sm:text-sm font-bold text-blue-100">خدمة عملاء</div>
           </div>
 
-          <div class="flex flex-col items-center">
+          <div class="flex flex-col items-center animate-fade-up delay-2">
             <div class="text-white text-xl mb-2"><i class="far fa-check-circle"></i></div>
             <div class="text-3xl md:text-4xl font-black mb-1">100%</div>
             <div class="text-xs sm:text-sm font-bold text-blue-100">ضمان الجودة</div>
           </div>
 
-          <div class="flex flex-col items-center">
+          <div class="flex flex-col items-center animate-fade-up delay-3">
             <div class="text-white text-xl mb-2"><i class="far fa-star"></i></div>
             <div class="text-3xl md:text-4xl font-black mb-1">+10</div>
             <div class="text-xs sm:text-sm font-bold text-blue-100">سنوات خبرة</div>
           </div>
 
-          <div class="flex flex-col items-center">
+          <div class="flex flex-col items-center animate-fade-up delay-4">
             <div class="text-white text-xl mb-2"><i class="far fa-smile"></i></div>
             <div class="text-3xl md:text-4xl font-black mb-1">+5000</div>
             <div class="text-xs sm:text-sm font-bold text-blue-100">عميل راضي</div>
@@ -346,7 +363,7 @@
   <section id="services" class="py-14 md:py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-      <div class="text-center mb-10 md:mb-12">
+      <div class="text-center mb-10 md:mb-12 animate-fade-up">
         <div class="title-decoration mb-2">
           <h2 class="text-2xl sm:text-3xl font-black text-primary">خدماتنا</h2>
         </div>
@@ -355,8 +372,7 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
 
-        <!-- Service 1 -->
-        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden">
+        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden animate-scale-in delay-1">
           <div class="w-full h-44 rounded-t-3xl relative mb-14">
             <img src="/سجاده4.png" alt="غسيل السجاد" class="w-full h-full object-cover"/>
             <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
@@ -367,8 +383,7 @@
           <p class="text-gray-500 text-sm leading-relaxed px-5 sm:px-6 font-semibold">غسيل عميق يزيل الأوساخ والبقع بفعالية</p>
         </div>
 
-        <!-- Service 2 -->
-        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden">
+        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden animate-scale-in delay-2">
           <div class="w-full h-44 rounded-t-3xl relative mb-14">
             <img src="/سجاده5.png" alt="تجفيف سريع" class="w-full h-full object-cover"/>
             <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
@@ -379,8 +394,7 @@
           <p class="text-gray-500 text-sm leading-relaxed px-5 sm:px-6 font-semibold">أحدث تقنيات التجفيف لحماية الألياف</p>
         </div>
 
-        <!-- Service 3 -->
-        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden">
+        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden animate-scale-in delay-3">
           <div class="w-full h-44 rounded-t-3xl relative mb-14">
             <img src="/سجاده6.png" alt="إزالة البقع" class="w-full h-full object-cover"/>
             <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
@@ -391,8 +405,7 @@
           <p class="text-gray-500 text-sm leading-relaxed px-5 sm:px-6 font-semibold">إزالة جميع أنواع البقع بدون أي ضرر</p>
         </div>
 
-        <!-- Service 4 -->
-        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden">
+        <div class="service-card bg-white rounded-3xl shadow-custom border border-gray-100 pb-8 flex flex-col items-center text-center overflow-hidden animate-scale-in delay-4">
           <div class="w-full h-44 rounded-t-3xl relative mb-14">
             <img src="/سجاده3.png" alt="تعطير وتنعيم" class="w-full h-full object-cover"/>
             <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
@@ -411,17 +424,15 @@
   <section id="features" class="py-14 md:py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-      <div class="text-center mb-12 md:mb-16">
+      <div class="text-center mb-12 md:mb-16 animate-fade-up">
         <div class="title-decoration mb-2">
           <h2 class="text-2xl sm:text-3xl font-black text-primary">كيف نعمل؟</h2>
         </div>
       </div>
 
-      <!-- Steps: 2-col on mobile, 4-col on desktop -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 relative">
 
-        <!-- Step 1 -->
-        <div class="flex flex-col items-center text-center relative step-item z-10">
+        <div class="flex flex-col items-center text-center relative step-item z-10 animate-fade-up delay-1">
           <div class="dotted-line hidden md:block"></div>
           <div class="relative mb-5">
             <div class="w-16 h-16 sm:w-20 sm:h-20 bg-accent rounded-full flex items-center justify-center text-secondary text-2xl sm:text-3xl z-10 relative">
@@ -433,8 +444,7 @@
           <p class="text-gray-500 text-xs sm:text-sm leading-relaxed font-semibold">نصل إليك لاستلام السجاد من مكانك</p>
         </div>
 
-        <!-- Step 2 -->
-        <div class="flex flex-col items-center text-center relative step-item z-10">
+        <div class="flex flex-col items-center text-center relative step-item z-10 animate-fade-up delay-2">
           <div class="dotted-line hidden md:block"></div>
           <div class="relative mb-5">
             <div class="w-16 h-16 sm:w-20 sm:h-20 bg-accent rounded-full flex items-center justify-center text-secondary text-2xl sm:text-3xl z-10 relative">
@@ -446,8 +456,7 @@
           <p class="text-gray-500 text-xs sm:text-sm leading-relaxed font-semibold">غسيل عميق ومواد آمنة على الألياف</p>
         </div>
 
-        <!-- Step 3 -->
-        <div class="flex flex-col items-center text-center relative step-item z-10">
+        <div class="flex flex-col items-center text-center relative step-item z-10 animate-fade-up delay-3">
           <div class="dotted-line hidden md:block"></div>
           <div class="relative mb-5">
             <div class="w-16 h-16 sm:w-20 sm:h-20 bg-accent rounded-full flex items-center justify-center text-secondary text-2xl sm:text-3xl z-10 relative">
@@ -459,8 +468,7 @@
           <p class="text-gray-500 text-xs sm:text-sm leading-relaxed font-semibold">تجفيف كامل وتعقيم لضمان الجودة</p>
         </div>
 
-        <!-- Step 4 -->
-        <div class="flex flex-col items-center text-center relative step-item z-10">
+        <div class="flex flex-col items-center text-center relative step-item z-10 animate-fade-up delay-4">
           <div class="relative mb-5">
             <div class="w-16 h-16 sm:w-20 sm:h-20 bg-accent rounded-full flex items-center justify-center text-secondary text-2xl sm:text-3xl z-10 relative">
               <i class="fas fa-home"></i>
@@ -474,160 +482,143 @@
       </div>
     </div>
   </section>
-  <!-- ======================== ABOUT US ======================== -->
-  <section class="py-12 md:py-14 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl flex flex-col md:flex-row items-stretch min-h-[300px]">
 
-        <!-- Decorative circles -->
+  <!-- ======================== ABOUT US ======================== -->
+  <section id="about" class="py-12 md:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl flex flex-col md:flex-row items-stretch min-h-[300px] animate-scale-in">
+
         <div class="absolute -top-10 -right-10 w-48 h-48 rounded-full border-[40px] border-secondary/10 pointer-events-none"></div>
         <div class="absolute -bottom-12 left-56 w-40 h-40 rounded-full border-[30px] border-secondary/10 pointer-events-none"></div>
 
-        <!-- TEXT SIDE (RTL = right side) -->
         <div class="relative z-10 flex-1 flex flex-col justify-center px-8 sm:px-12 md:px-14 py-12">
 
-          <!-- Eyebrow badge -->
-          <div class="inline-flex items-center gap-2 bg-secondary/25 text-blue-200 px-4 py-1.5 rounded-full text-xs font-bold mb-5 w-fit">
+          <div class="inline-flex items-center gap-2 bg-secondary/25 text-blue-200 px-4 py-1.5 rounded-full text-xs font-bold mb-5 w-fit animate-fade-up delay-1">
             <i class="fas fa-info-circle"></i>
             عن العشري
           </div>
 
-          <!-- Title -->
-          <h2 class="text-3xl sm:text-4xl font-black text-white leading-snug mb-2">
+          <h2 class="text-3xl sm:text-4xl font-black text-white leading-snug mb-2 animate-fade-up delay-2">
             خبرة منذ <span class="text-blue-400">سنين</span>
           </h2>
-          <p class="text-xl sm:text-2xl font-black text-blue-200 mb-5">وثقة عملائنا سر نجاحنا</p>
+          <p class="text-xl sm:text-2xl font-black text-blue-200 mb-5 animate-fade-up delay-3">وثقة عملائنا سر نجاحنا</p>
 
-          <!-- Description -->
-          <p class="text-blue-300 text-sm font-semibold leading-loose mb-8 max-w-lg">
+          <p class="text-blue-300 text-sm font-semibold leading-loose mb-8 max-w-lg animate-fade-up delay-4">
             مغسلة العشري للسجاد تقدم أفضل خدمات غسيل السجاد بجودة عالية وأسعار مناسبة، ونحرص دائماً على رضا عملائنا ونظافة سجادهم كأنه جديد.
           </p>
 
-          <!-- CTA -->
           <a href="#"
-             class="inline-flex items-center gap-2 bg-secondary hover:bg-blue-700 text-white px-7 py-3 rounded-full font-bold text-sm transition-colors w-fit shadow-lg">
+             class="inline-flex items-center gap-2 bg-secondary hover:bg-blue-700 text-white px-7 py-3 rounded-full font-bold text-sm transition-colors w-fit shadow-lg animate-fade-up delay-5">
             اقرأ المزيد
             <i class="fas fa-arrow-left text-xs"></i>
           </a>
         </div>
 
-        <!-- LOGO CARD SIDE -->
-   <div class="relative z-10 flex items-center justify-center px-8 py-10 md:w-72">
-  <div class="bg-white/5 border border-white/15 rounded-3xl px-8 py-8 flex flex-col items-center gap-3 text-center backdrop-blur-sm">
-
-    <!-- Logo image clipped to card shape -->
-   <div class="w-48 h-48 overflow-hidden">
-  <img src="/ChatGPT Image Jul 10, 2026, 03_35_40 AM.png" alt="شعار العشري" class="w-48 h-48 object-contain"/>
-</div>
-
-   
-    <!-- Stars -->
-    <div class="flex gap-1 text-yellow-400 text-sm">
-      <i class="fas fa-star"></i>
-      <i class="fas fa-star"></i>
-      <i class="fas fa-star"></i>
-      <i class="fas fa-star"></i>
-      <i class="fas fa-star"></i>
-    </div>
-
-    <!-- Tagline -->
-    <div class="text-blue-300 text-xs font-bold border-t border-white/15 pt-3 w-full text-center">
-      نظافة تستحق الثقة
-    </div>
-  </div>
-</div>
+        <div class="relative z-10 flex items-center justify-center px-8 py-10 md:w-72">
+          <div class="bg-white/5 border border-white/15 rounded-3xl px-8 py-8 flex flex-col items-center gap-3 text-center backdrop-blur-sm animate-scale-in delay-3">
+            <div class="w-48 h-48 overflow-hidden">
+              <img src="/ChatGPT Image Jul 10, 2026, 03_35_40 AM.png" alt="شعار العشري" class="w-48 h-48 object-contain"/>
+            </div>
+            <div class="flex gap-1 text-yellow-400 text-sm">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="text-blue-300 text-xs font-bold border-t border-white/15 pt-3 w-full text-center">
+              نظافة تستحق الثقة
+            </div>
+          </div>
+        </div>
 
       </div>
     </div>
   </section>
+
   <!-- ======================== FAQ ======================== -->
-<section class="py-14 md:py-16 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+  <section id="faq" class="py-14 md:py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-    <!-- Title -->
-    <div class="title-decoration mb-10 md:mb-12">
-      <h2 class="text-2xl sm:text-3xl font-black text-primary">الأسئلة الشائعة</h2>
+      <div class="title-decoration mb-10 md:mb-12 animate-fade-up">
+        <h2 class="text-2xl sm:text-3xl font-black text-primary">الأسئلة الشائعة</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-1">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">هل إزالة البقع مضمونة؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نضمن بنسبة كبيرة إزالة معظم البقع دون الإضرار بالسجاد.</div>
+          </div>
+        </div>
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-2">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">كم يستغرق غسيل السجاد؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">عادةً من 24 إلى 48 ساعة حسب نوع السجاد وحالته.</div>
+          </div>
+        </div>
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-3">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">كيف أحافظ على نظافة سجاديك بعد الغسيل؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نوصي بالنشف الدوري وتجنب السوائل والبقع فور حدوثها.</div>
+          </div>
+        </div>
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-4">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">هل تستخدمون مواد تنظيف آمنة؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، نستخدم مواد تنظيف آمنة تماماً وصديقة للبيئة.</div>
+          </div>
+        </div>
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-5">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">هل تغسلون جميع أنواع السجاد؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، نغسل جميع أنواع السجاد البدوي والآلي والموكيت.</div>
+          </div>
+        </div>
+
+        <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all animate-fade-up delay-6">
+          <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
+            <i class="fas fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div>
+            <div class="faq-q font-black text-primary text-sm sm:text-base">هل يوجد خدمة استلام وتوصيل؟</div>
+            <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، لدينا خدمة استلام وتوصيل مجانية داخل المناطق المحددة.</div>
+          </div>
+        </div>
+
+      </div>
     </div>
-
-    <!-- Grid -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">هل إزالة البقع مضمونة؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نضمن بنسبة كبيرة إزالة معظم البقع دون الإضرار بالسجاد.</div>
-        </div>
-      </div>
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">كم يستغرق غسيل السجاد؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">عادةً من 24 إلى 48 ساعة حسب نوع السجاد وحالته.</div>
-        </div>
-      </div>
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">كيف أحافظ على نظافة سجاديك بعد الغسيل؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نوصي بالنشف الدوري وتجنب السوائل والبقع فور حدوثها.</div>
-        </div>
-      </div>
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">هل تستخدمون مواد تنظيف آمنة؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، نستخدم مواد تنظيف آمنة تماماً وصديقة للبيئة.</div>
-        </div>
-      </div>
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">هل تغسلون جميع أنواع السجاد؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، نغسل جميع أنواع السجاد البدوي والآلي والموكيت.</div>
-        </div>
-      </div>
-
-      <div class="faq-item flex items-start gap-4 bg-white border border-gray-100 rounded-2xl p-5 cursor-pointer hover:shadow-custom hover:border-blue-100 transition-all">
-        <button class="faq-toggle w-8 h-8 flex-shrink-0 rounded-full border-2 border-secondary text-secondary flex items-center justify-center text-xs mt-0.5 transition-all">
-          <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div>
-          <div class="faq-q font-black text-primary text-sm sm:text-base">هل يوجد خدمة استلام وتوصيل؟</div>
-          <div class="faq-a hidden mt-2 text-gray-500 text-sm font-semibold leading-relaxed">نعم، لدينا خدمة استلام وتوصيل مجانية داخل المناطق المحددة.</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-<!-- ======================== END FAQ ======================== -->
-  <!-- ======================== END ABOUT US ======================== -->
+  </section>
 
   <!-- ======================== CTA SECTION ======================== -->
-  <section class="py-10 md:py-12 bg-white mb-8 md:mb-10">
+  <section id="cta" class="py-10 md:py-12 bg-white mb-8 md:mb-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl">
+      <div class="bg-primary rounded-[2rem] relative overflow-hidden shadow-2xl animate-scale-in">
 
-        <!-- Text & Buttons -->
         <div class="relative z-20 py-10 md:py-12 px-6 sm:px-8 md:px-14 flex flex-col items-start justify-center md:w-[60%]">
-          <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">جاهز لراحة بالك؟</h2>
-          <p class="text-blue-100 mb-7 font-semibold text-sm">اتصل بنا الآن أو راسلنا لنصل إليك في أسرع وقت</p>
-          <div class="flex flex-col sm:flex-row flex-wrap gap-3 w-full sm:w-auto">
+          <h2 class="text-2xl sm:text-3xl font-black text-white mb-3 animate-fade-up delay-1">جاهز لراحة بالك؟</h2>
+          <p class="text-blue-100 mb-7 font-semibold text-sm animate-fade-up delay-2">اتصل بنا الآن أو راسلنا لنصل إليك في أسرع وقت</p>
+          <div class="flex flex-col sm:flex-row flex-wrap gap-3 w-full sm:w-auto animate-fade-up delay-3">
             <a href="tel:01027432486"
                class="bg-white text-secondary px-6 sm:px-8 py-3 rounded-full font-bold flex items-center justify-center gap-3 hover:bg-gray-100 transition-colors shadow-lg text-sm sm:text-base">
               <i class="fas fa-phone-alt"></i>
@@ -641,7 +632,6 @@
           </div>
         </div>
 
-        <!-- Image on desktop only -->
         <div class="absolute hidden md:block top-0 left-0 w-[45%] h-full pointer-events-none">
           <img
             src="/WhatsApp Image 2026-07-10 at 03.15.57.jpeg"
@@ -679,24 +669,48 @@
   </footer>
 
   <script>
+    // ===== MOBILE MENU =====
     const toggle = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
     toggle.addEventListener('click', () => menu.classList.toggle('open'));
     menu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => menu.classList.remove('open')));
-  
-  // FAQ Accordion
-document.querySelectorAll('.faq-item').forEach(item => {
-  item.addEventListener('click', () => {
-    const answer = item.querySelector('.faq-a');
-    const icon = item.querySelector('.faq-toggle i');
-    const toggle = item.querySelector('.faq-toggle');
-    answer.classList.toggle('hidden');
-    icon.style.transform = answer.classList.contains('hidden') ? '' : 'rotate(180deg)';
-    toggle.classList.toggle('bg-secondary');
-    toggle.classList.toggle('text-white');
-    toggle.classList.toggle('text-secondary');
-  });
-});
+
+    // ===== SCROLL ANIMATIONS =====
+    const animatedEls = document.querySelectorAll('.animate-fade-up, .animate-fade-in, .animate-scale-in');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    animatedEls.forEach(el => observer.observe(el));
+
+    // Hero يظهر فور تحميل الصفحة
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.animate-fade-up, .animate-scale-in').forEach(el => {
+        if (el.closest('section.relative')) {
+          setTimeout(() => el.classList.add('visible'), 200);
+        }
+      });
+    });
+
+    // ===== FAQ ACCORDION =====
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const answer = item.querySelector('.faq-a');
+        const icon = item.querySelector('.faq-toggle i');
+        const btn = item.querySelector('.faq-toggle');
+        answer.classList.toggle('hidden');
+        icon.style.transform = answer.classList.contains('hidden') ? '' : 'rotate(180deg)';
+        btn.classList.toggle('bg-secondary');
+        btn.classList.toggle('text-white');
+        btn.classList.toggle('text-secondary');
+      });
+    });
   </script>
 
 </body>
