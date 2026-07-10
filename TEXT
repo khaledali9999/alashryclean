@@ -1,0 +1,88 @@
+ <section class="relative min-h-[90vh] flex items-center overflow-hidden bg-white">
+    <!-- Background image -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="/WhatsApp Image 2026-07-10 at 01.30.23.jpeg"
+        alt="مغسلة السجاد"
+        class="h-full object-cover absolute left-0 top-0"
+        style="width: 55%; object-position: center center;"
+      />
+      <div class="hero-bg absolute inset-0"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full py-16 md:py-20">
+      <!-- On mobile: content centered at bottom; on desktop: right-aligned -->
+      <div class="max-w-xl md:ml-auto mt-auto md:mt-0">
+        <!-- Badge -->
+        <div class="quality-badge mb-5">
+          <i class="fas fa-shield-alt text-secondary"></i>
+          نظافة.. جودة.. ثقة
+        </div>
+
+        <!-- Title -->
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-primary leading-tight mb-4">
+          مغسلة السجاد<br/>
+          <span class="text-secondary">العشري</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-gray-600 pt-5 text-base sm:text-lg mb-8 leading-relaxed">
+          نعتني بسجادك كما تستحق، بأحدث الأجهزة وأفضل مواد التنظيف للحفاظ على جماله وجودته.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap gap-3 mb-10">
+          <a href="https://wa.me/201027432486" class="btn-primary text-sm sm:text-base">
+            <i class="fas fa-phone-alt"></i>
+            تواصل معنا الآن
+          </a>
+          <a href="#services" class="btn-outline text-sm sm:text-base">
+            <i class="fas fa-th-large"></i>
+            خدماتنا
+          </a>
+        </div>
+
+        <!-- 4 Features Row -->
+        <div class="grid grid-cols-4 gap-2 sm:gap-3">
+          <div class="feature-icon-box">
+            <i class="fas fa-award text-secondary text-lg sm:text-xl"></i>
+            <div class="text-center">
+              <div class="text-xs text-gray-500">خبرة</div>
+              <div class="text-xs font-bold text-primary">سنوات</div>
+            </div>
+          </div>
+          <div class="feature-icon-box">
+            <i class="fas fa-leaf text-secondary text-lg sm:text-xl"></i>
+            <div class="text-center">
+              <div class="text-xs text-gray-500">مواد تنظيف</div>
+              <div class="text-xs font-bold text-primary">آمنة</div>
+            </div>
+          </div>
+          <div class="feature-icon-box">
+            <i class="fas fa-cog text-secondary text-lg sm:text-xl"></i>
+            <div class="text-center">
+              <div class="text-xs text-gray-500">أجهزة</div>
+              <div class="text-xs font-bold text-primary">حديثة</div>
+            </div>
+          </div>
+          <div class="feature-icon-box">
+            <i class="fas fa-shield-virus text-secondary text-lg sm:text-xl"></i>
+            <div class="text-center">
+              <div class="text-xs text-gray-500">تعقيم</div>
+              <div class="text-xs font-bold text-primary">عالي الجودة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    .hero-bg {
+      background: linear-gradient(to right, rgba(255,255,255,0) 0, rgba(255,255,255,0.2) 40%, rgba(255,255,255,0.99) 50%, rgba(255,255,255,1) 58%);
+    }
+
+    /* Mobile hero: overlay from bottom */
+    @media (max-width: 768px) {
+      .hero-bg {
+        background: linear-gradient(to top, rgba(255,255,255,0.97) 40%, rgba(255,255,255,0.75) 70%, rgba(255,255,255,0.1) 100%);
+      }
+    }
